@@ -3,12 +3,12 @@ class Solution {
         HashMap<Integer,Integer>map=new HashMap<>();
         int ans=nums.length/2;
         for(int num:nums){
-            
-            int count=map.getOrDefault(num,0)+1;
+             map.put(num, map.getOrDefault(num, 0) + 1);
+            int count=map.get(num);
             if(count>ans){
                 return num;
             }
-            map.put(num,count);
+            
 
         }
         return -1;
