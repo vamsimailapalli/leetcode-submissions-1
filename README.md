@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0217-contains-duplicate) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Hash Table
 |  |
 | ------- |
@@ -13,4 +14,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0217-contains-duplicate) |
+## Math
+|  |
+| ------- |
+| [3232-find-if-digit-game-can-be-won](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3232-find-if-digit-game-can-be-won) |
 <!---LeetCode Topics End-->
