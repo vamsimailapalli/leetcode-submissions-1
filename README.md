@@ -8,12 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0217-contains-duplicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0217-contains-duplicate) |
+| [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
 | ------- |
@@ -22,9 +24,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0136-single-number) |
+## Matrix
+|  |
+| ------- |
+| [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 <!---LeetCode Topics End-->
