@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0001-two-sum) |
 | [0136-single-number](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -17,12 +18,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0389-find-the-difference) |
 | [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0389-find-the-difference) |
 ## Math
 |  |
@@ -61,4 +64,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0389-find-the-difference) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
