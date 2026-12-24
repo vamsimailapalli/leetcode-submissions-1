@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0367-valid-perfect-square) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0069-sqrtx) |
 | [0287-find-the-duplicate-number](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0367-valid-perfect-square) |
@@ -85,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0560-subarray-sum-equals-k) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
