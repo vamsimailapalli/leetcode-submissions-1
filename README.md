@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0349-intersection-of-two-arrays) |
+| [0560-subarray-sum-equals-k](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0389-find-the-difference) |
+| [0560-subarray-sum-equals-k](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0560-subarray-sum-equals-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
@@ -77,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
