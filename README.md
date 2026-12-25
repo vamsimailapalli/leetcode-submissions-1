@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0349-intersection-of-two-arrays) |
+| [0485-max-consecutive-ones](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0744-find-smallest-letter-greater-than-target) |
