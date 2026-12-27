@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3894-traffic-signal-color](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0344-reverse-string](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0389-find-the-difference) |
+| [3894-traffic-signal-color](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -109,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
