@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0560-subarray-sum-equals-k) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0344-reverse-string](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0389-find-the-difference) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3894-traffic-signal-color](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1004-max-consecutive-ones-iii) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Simulation
 |  |
