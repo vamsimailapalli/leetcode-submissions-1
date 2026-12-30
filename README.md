@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0930-binary-subarrays-with-sum](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0930-binary-subarrays-with-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0367-valid-perfect-square) |
+| [1248-count-number-of-nice-subarrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2965-find-missing-and-repeated-values](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/2965-find-missing-and-repeated-values) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/3232-find-if-digit-game-can-be-won) |
@@ -115,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Newton's Method
 |  |
@@ -126,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0930-binary-subarrays-with-sum](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vamsimailapalli/leetcode-submissions-1/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Simulation
